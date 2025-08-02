@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "openai": "0.11.0",
+    "google-api-python-client": "2.0.0",
+    "streamlit": "1.0.0",
+    "pillow": "8.0.0",
+    "requests": "2.25.0"
+  },
+  "metadata": {
+    "uv_version": "0.2.0",
+    "python_version": "3.8.5",
+    "platform": "Darwin",
+    "timestamp": "2025-08-02T12:00:00Z"
+  }
+}
